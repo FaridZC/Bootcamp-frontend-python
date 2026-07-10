@@ -1,0 +1,39 @@
+/* Estilos CSS */
+body {
+    background-color: peru;
+}
+
+h2 {
+    background-color: rgb(116, 105, 105);
+    font-size: 50px;
+}
+
+h3 {
+    background-color: green;
+    font-size: 50px;
+}
+
+h4 {
+    background-color: blue;
+    font-size: 50px;
+}
+p {
+    color:blue;
+}
+
+h5 {
+    background-color: aqua;
+    font-size: 50px;
+}
+
+#estado {
+    background-color: yellow;
+}
+
+.btn {
+    background-color: red;
+}
+
+.texto-resaltado {
+    color: blue;
+}
